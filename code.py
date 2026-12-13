@@ -84,7 +84,7 @@ def per():
                 break
 
 
-    print( '받은 수식의 상태: ' + ''.join(input_2) )
+    print( '받은 수식의 결과: ' + ''.join(input_2) )
     
 
 
